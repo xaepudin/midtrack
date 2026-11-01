@@ -1,15 +1,56 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- In-app brand mark: play head inside a seek ring. -->
+<!-- In-app brand mark: the Midtrack app icon — mint waveform and orange needle
+     on the navy squircle. Used in the main-screen header and as the fallback
+     icon for apps with no launcher icon. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="24dp"
-    android:height="24dp"
-    android:viewportWidth="24"
-    android:viewportHeight="24">
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M26,0 H82 A26,26 0 0 1 108,26 V82 A26,26 0 0 1 82,108 H26 A26,26 0 0 1 0,82 V26 A26,26 0 0 1 26,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="108"
+                android:endY="108"
+                android:startColor="#FF123C49"
+                android:centerColor="#FF0B1B28"
+                android:endColor="#FF070C1A" />
+        </aapt:attr>
+    </path>
     <path
-        android:fillColor="#FF000000"
-        android:fillType="evenOdd"
-        android:pathData="M12,2A10,10 0 1,1 12,22A10,10 0 1,1 12,2ZM12,4.5A7.5,7.5 0 1,0 12,19.5A7.5,7.5 0 1,0 12,4.5Z" />
+        android:fillColor="#FFB2F1E9"
+        android:pathData="M25.77,47.68 H25.77 A3.09,3.09 0 0 1 28.87,50.78 V57.22 A3.09,3.09 0 0 1 25.77,60.32 H25.77 A3.09,3.09 0 0 1 22.68,57.22 V50.78 A3.09,3.09 0 0 1 25.77,47.68 Z" />
     <path
-        android:fillColor="#FF000000"
-        android:pathData="M9.5,8L9.5,16L16,12Z" />
+        android:fillColor="#FFB2F1E9"
+        android:pathData="M35.18,41.63 H35.18 A3.09,3.09 0 0 1 38.27,44.72 V63.28 A3.09,3.09 0 0 1 35.18,66.37 H35.18 A3.09,3.09 0 0 1 32.09,63.28 V44.72 A3.09,3.09 0 0 1 35.18,41.63 Z" />
+    <path
+        android:fillColor="#FFB2F1E9"
+        android:pathData="M44.59,34.79 H44.59 A3.09,3.09 0 0 1 47.68,37.88 V70.12 A3.09,3.09 0 0 1 44.59,73.21 H44.59 A3.09,3.09 0 0 1 41.5,70.12 V37.88 A3.09,3.09 0 0 1 44.59,34.79 Z" />
+    <path
+        android:fillColor="#FFB2F1E9"
+        android:pathData="M54,29 H54 A3.09,3.09 0 0 1 57.09,32.09 V75.91 A3.09,3.09 0 0 1 54,79 H54 A3.09,3.09 0 0 1 50.91,75.91 V32.09 A3.09,3.09 0 0 1 54,29 Z" />
+    <path
+        android:fillColor="#FFB2F1E9"
+        android:pathData="M63.41,34.79 H63.41 A3.09,3.09 0 0 1 66.5,37.88 V70.12 A3.09,3.09 0 0 1 63.41,73.21 H63.41 A3.09,3.09 0 0 1 60.32,70.12 V37.88 A3.09,3.09 0 0 1 63.41,34.79 Z" />
+    <path
+        android:fillColor="#FFB2F1E9"
+        android:pathData="M72.82,41.63 H72.82 A3.09,3.09 0 0 1 75.91,44.72 V63.28 A3.09,3.09 0 0 1 72.82,66.37 H72.82 A3.09,3.09 0 0 1 69.73,63.28 V44.72 A3.09,3.09 0 0 1 72.82,41.63 Z" />
+    <path
+        android:fillColor="#FFB2F1E9"
+        android:pathData="M82.23,47.68 H82.23 A3.09,3.09 0 0 1 85.32,50.78 V57.22 A3.09,3.09 0 0 1 82.23,60.32 H82.23 A3.09,3.09 0 0 1 79.13,57.22 V50.78 A3.09,3.09 0 0 1 82.23,47.68 Z" />
+    <path
+        android:fillColor="#FFFBA652"
+        android:fillAlpha="0.05"
+        android:pathData="M54,16.63 H54 A4.74,4.74 0 0 1 58.74,21.36 V86.64 A4.74,4.74 0 0 1 54,91.37 H54 A4.74,4.74 0 0 1 49.26,86.64 V21.36 A4.74,4.74 0 0 1 54,16.63 Z" />
+    <path
+        android:fillColor="#FFFBA652"
+        android:fillAlpha="0.08"
+        android:pathData="M54,16.63 H54 A3,3 0 0 1 57,19.63 V88.37 A3,3 0 0 1 54,91.37 H54 A3,3 0 0 1 51,88.37 V19.63 A3,3 0 0 1 54,16.63 Z" />
+    <path
+        android:fillColor="#FFFBA652"
+        android:pathData="M54,17.68 H54 A1.58,1.58 0 0 1 55.58,19.26 V88.74 A1.58,1.58 0 0 1 54,90.32 H54 A1.58,1.58 0 0 1 52.42,88.74 V19.26 A1.58,1.58 0 0 1 54,17.68 Z" />
 </vector>

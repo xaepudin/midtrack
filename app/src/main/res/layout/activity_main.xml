@@ -29,22 +29,12 @@
             android:paddingTop="8dp"
             android:paddingBottom="4dp">
 
-            <com.google.android.material.card.MaterialCardView
+            <!-- The app icon itself, so the header matches the launcher. -->
+            <ImageView
                 android:layout_width="56dp"
                 android:layout_height="56dp"
-                app:cardBackgroundColor="?attr/colorPrimaryContainer"
-                app:cardCornerRadius="999dp"
-                app:cardElevation="0dp">
-
-                <ImageView
-                    android:layout_width="30dp"
-                    android:layout_height="30dp"
-                    android:layout_gravity="center"
-                    android:contentDescription="@null"
-                    android:src="@drawable/ic_brand"
-                    android:tint="?attr/colorOnPrimaryContainer"
-                    tools:ignore="UseAppTint" />
-            </com.google.android.material.card.MaterialCardView>
+                android:contentDescription="@null"
+                android:src="@drawable/ic_brand" />
 
             <LinearLayout
                 android:layout_width="0dp"
