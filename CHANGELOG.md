@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.0.1 — 2026-11-01
+
+New app icon.
+
+- New brand mark: a mint waveform with an orange needle on a navy backdrop,
+  replacing the old play head in a seek ring.
+- Adaptive launcher icon with a dedicated monochrome layer for Android 13+
+  themed icons.
+- The main-screen header now shows the app icon itself instead of a tinted
+  glyph, and the same badge is the fallback icon in the app list.
+- Notification icon simplified to a five-bar silhouette so it stays legible
+  at 24dp.
+
 ## 1.0.0 — 2026-10-27
 
 First public release.

@@ -40,10 +40,10 @@ No ads. No account. No internet permission. No tracking. Midtrack has no server 
 Midtrack is not affiliated with Google, YouTube, YouTube Music, Spotify, or any other music service. Product names are used only to describe compatibility.
 ```
 
-### What's new (1.0.0)
+### What's new (1.0.1)
 
 ```
-First public release. Midtrack is a player-neutral rewrite with a new identity, English-only UI, a first-run setup checklist, a focused main screen with health warnings, a clean app picker with search/pins/bulk selection, separate Apps and Advanced settings screens, optional guardrails (off by default), per-app rules, notification controls and a Quick Settings tile.
+New app icon: a mint waveform with an orange needle on a navy backdrop, refreshed across the launcher, the app header and the notification. Nothing else changed — same jumps, same rules, same privacy.
 ```
 
 ## Graphic assets

@@ -13,7 +13,7 @@ Setup, build and debugging notes for Midtrack. For the design, see
 | Launcher label | `Midtrack` |
 | Minimum SDK | 26 (Android 8.0) |
 | Target / compile SDK | 36 (Android 16) |
-| Version | `1.0.0` (`versionCode` 1) |
+| Version | `1.0.1` (`versionCode` 2) |
 | License | GPL-3.0 |
 
 If the application ID changes, update it in `app/build.gradle.kts` and move the
