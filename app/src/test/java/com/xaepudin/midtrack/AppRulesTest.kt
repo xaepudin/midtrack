@@ -1,21 +1,20 @@
 package com.xaepudin.midtrack
 
+import com.xaepudin.midtrack.domain.AppRules
+import com.xaepudin.midtrack.domain.JumpMode
+import com.xaepudin.midtrack.domain.SeekLogic
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
-/**
- * Per-app rules: what one app's stored rule does when it is complete, when it
- * is half-written, and when it is nonsense. A stored rule must never be able
- * to break a jump, so most of this is about falling back safely.
- */
+/** Pure JVM tests for v1 per-app rule encoding and tolerant decoding. */
 class AppRulesTest {
 
     private val global = SeekLogic.Config(
         enabled = true,
-        mode = "relative",
+        mode = JumpMode.RELATIVE,
         absoluteSeconds = 60,
         relativePercent = 20,
         randomMin = 15,
@@ -30,7 +29,7 @@ class AppRulesTest {
     @Test
     fun `a full rule survives a round trip`() {
         val custom = global.copy(
-            mode = "absolute",
+            mode = JumpMode.ABSOLUTE,
             absoluteSeconds = 15,
             relativePercent = 35,
             randomMin = 10,
@@ -46,7 +45,6 @@ class AppRulesTest {
     fun `a rule only overrides what it stores`() {
         val rule = decoded("v1;pct=35")
         assertEquals(35, rule.relativePercent)
-        // Everything else keeps the global default, including its guardrails.
         assertEquals(global.mode, rule.mode)
         assertEquals(global.minDurationSec, rule.minDurationSec)
         assertEquals(global.maxTargetPercent, rule.maxTargetPercent)
@@ -79,10 +77,9 @@ class AppRulesTest {
 
     @Test
     fun `enabled always follows the master switch`() {
-        // A rule says where to jump, never whether the app is on at all.
         assertTrue(decoded("v1;enabled=false").enabled)
         val off = global.copy(enabled = false)
-        assertEquals(false, AppRules.decode("v1;pct=25", off).enabled)
+        assertFalse(AppRules.decode("v1;pct=25", off).enabled)
     }
 
     @Test
@@ -101,7 +98,7 @@ class AppRulesTest {
     }
 
     @Test
-    fun `the stored format is a stable, readable envelope`() {
+    fun `the stored format is a stable, readable v1 envelope`() {
         val encoded = AppRules.encode(global)
         assertTrue("unexpected format: $encoded", encoded.startsWith("v1;"))
         assertTrue(encoded.contains("mode=relative"))

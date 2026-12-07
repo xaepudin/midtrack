@@ -32,6 +32,7 @@
     </queries>
 
     <application
+        android:name=".MidtrackApp"
         android:allowBackup="true"
         android:appCategory="audio"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -57,20 +58,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-
-        <activity
-            android:name=".AppsActivity"
-            android:exported="false"
-            android:label="@string/apps_title"
-            android:parentActivityName=".MainActivity"
-            android:windowSoftInputMode="adjustResize" />
-
-        <activity
-            android:name=".AdvancedActivity"
-            android:exported="false"
-            android:label="@string/advanced_title"
-            android:parentActivityName=".MainActivity"
-            android:windowSoftInputMode="adjustResize" />
 
         <activity
             android:name=".SetupActivity"

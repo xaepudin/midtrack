@@ -1,23 +1,78 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Midtrack theme: Material 3 Expressive (material 1.14.0) with a
-         teal "seek signal" brand palette. The M3 Expressive DayNight parent
-         gives us dynamic color (Material You) on Android 12+, large dynamic
-         shape tokens and the full container color scale; the explicit roles
-         below are the branded fallback for API 26-30 devices and for colors
-         the palette owns. Light/dark/night variants live in
-         values[-night][-v27]/themes.xml. -->
-
-    <!-- Pill shapes for buttons and pill-like elements -->
     <style name="ShapeAppearanceOverlay.SS.Pill" parent="">
         <item name="cornerFamily">rounded</item>
         <item name="cornerSize">50%</item>
     </style>
 
-    <!-- Large expressive corners for text fields -->
-    <style name="ShapeAppearanceOverlay.SS.Field" parent="">
+    <style name="ShapeAppearanceOverlay.SS.SheetTop" parent="">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">16dp</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <!-- Borderless tonal surface card -->
+    <style name="Widget.Midtrack.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainer</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <!-- High-contrast segmented toggle button -->
+    <style name="Widget.Midtrack.SegmentedButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">?attr/colorOutlineVariant</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="backgroundTint">@color/selector_segment_bg</item>
+        <item name="android:textColor">@color/selector_segment_text</item>
+        <item name="iconTint">@color/selector_segment_text</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <!-- Dead-centered circular icon button (no off-center default insets/padding) -->
+    <style name="Widget.Midtrack.IconButton" parent="Widget.Material3.Button.IconButton">
+        <item name="android:padding">0dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:gravity">center</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">0dp</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.SS.Pill</item>
+    </style>
+
+    <style name="Widget.Midtrack.IconButton.Tonal" parent="Widget.Material3.Button.IconButton.Filled.Tonal">
+        <item name="android:padding">0dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:gravity">center</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">0dp</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.SS.Pill</item>
+    </style>
+
+    <style name="Widget.Midtrack.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">?attr/colorSurfaceContainer</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.SS.SheetTop</item>
+    </style>
+
+    <style name="ThemeOverlay.Midtrack.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.Midtrack.BottomSheet</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
     </style>
 
     <style name="Base.Theme.Midtrack" parent="Theme.Material3Expressive.DayNight.NoActionBar">
@@ -50,18 +105,16 @@
         <item name="colorOutline">@color/ss_outline</item>
         <item name="colorOutlineVariant">@color/ss_outline_variant</item>
 
-        <!-- Tonal elevation scale -->
         <item name="colorSurfaceContainerLowest">@color/ss_surface_container_lowest</item>
         <item name="colorSurfaceContainerLow">@color/ss_surface_container_low</item>
         <item name="colorSurfaceContainer">@color/ss_surface_container</item>
         <item name="colorSurfaceContainerHigh">@color/ss_surface_container_high</item>
         <item name="colorSurfaceContainerHighest">@color/ss_surface_container_highest</item>
 
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Midtrack.BottomSheet</item>
         <item name="android:windowBackground">@color/ss_background</item>
-        <!-- System bars: opaque + themed on API <35; ignored (edge-to-edge
-             enforced) on Android 15+. -->
-        <item name="android:statusBarColor">@color/ss_background</item>
-        <item name="android:navigationBarColor">@color/ss_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:windowLightStatusBar">true</item>
     </style>
 
