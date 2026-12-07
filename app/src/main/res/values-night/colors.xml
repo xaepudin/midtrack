@@ -1,45 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Midtrack "seek signal" palette — dark theme overrides. -->
+    <!-- Midtrack Studio palette — Dark theme (Signature Studio Look).
+         Deep slate-navy canvas, crisp signal-mint waveform, warm amber playhead needle. -->
 
-    <color name="ss_primary">#FF80D4D9</color>
-    <color name="ss_on_primary">#FF003739</color>
-    <color name="ss_primary_container">#FF005052</color>
-    <color name="ss_on_primary_container">#FF9CF1F6</color>
+    <color name="ss_primary">#FF6CE5D8</color>
+    <color name="ss_on_primary">#FF003733</color>
+    <color name="ss_primary_container">#FF0E3D3B</color>
+    <color name="ss_on_primary_container">#FFB2F5EC</color>
 
-    <color name="ss_secondary">#FFB0CCCE</color>
-    <color name="ss_on_secondary">#FF1B3436</color>
-    <color name="ss_secondary_container">#FF324B4D</color>
-    <color name="ss_on_secondary_container">#FFCCE8EA</color>
+    <color name="ss_secondary">#FF9FBEC1</color>
+    <color name="ss_on_secondary">#FF153033</color>
+    <color name="ss_secondary_container">#FF20343D</color>
+    <color name="ss_on_secondary_container">#FFCDE4E7</color>
 
-    <color name="ss_tertiary">#FFB0C9E8</color>
-    <color name="ss_on_tertiary">#FF1B3149</color>
-    <color name="ss_tertiary_container">#FF334860</color>
-    <color name="ss_on_tertiary_container">#FFD3E4FF</color>
+    <!-- Warm amber seek needle accent (matches ic_brand #FBA652) -->
+    <color name="ss_tertiary">#FFFBA652</color>
+    <color name="ss_on_tertiary">#FF3D2000</color>
+    <color name="ss_tertiary_container">#FF3D2812</color>
+    <color name="ss_on_tertiary_container">#FFFFDFBD</color>
 
-    <color name="ss_error">#FFFFB4AB</color>
-    <color name="ss_on_error">#FF690005</color>
-    <color name="ss_error_container">#FF93000A</color>
+    <color name="ss_error">#FFFF8A80</color>
+    <color name="ss_on_error">#FF5C0005</color>
+    <color name="ss_error_container">#FF49181B</color>
     <color name="ss_on_error_container">#FFFFDAD6</color>
 
-    <color name="ss_background">#FF101415</color>
-    <color name="ss_on_background">#FFE0E3E3</color>
-    <color name="ss_surface">#FF101415</color>
-    <color name="ss_on_surface">#FFE0E3E3</color>
-    <color name="ss_surface_variant">#FF3F4849</color>
-    <color name="ss_on_surface_variant">#FFBEC8C9</color>
-    <color name="ss_outline">#FF889293</color>
-    <color name="ss_outline_variant">#FF3F4849</color>
+    <color name="ss_background">#FF0B1117</color>
+    <color name="ss_on_background">#FFE7EEF4</color>
+    <color name="ss_surface">#FF0B1117</color>
+    <color name="ss_on_surface">#FFE7EEF4</color>
+    <color name="ss_surface_variant">#FF1F2D3B</color>
+    <color name="ss_on_surface_variant">#FF8FA0B0</color>
+    <color name="ss_outline">#FF5A6B7C</color>
+    <color name="ss_outline_variant">#FF243444</color>
 
-    <!-- Tonal elevation scale (Material 3 container roles) -->
-    <color name="ss_surface_container_lowest">#FF0B0F10</color>
-    <color name="ss_surface_container_low">#FF181C1D</color>
-    <color name="ss_surface_container">#FF1C2021</color>
-    <color name="ss_surface_container_high">#FF262B2B</color>
-    <color name="ss_surface_container_highest">#FF313535</color>
+    <!-- Tonal elevation scale (layered slate-navy surfaces, zero harsh borders) -->
+    <color name="ss_surface_container_lowest">#FF070C11</color>
+    <color name="ss_surface_container_low">#FF111922</color>
+    <color name="ss_surface_container">#FF16212C</color>
+    <color name="ss_surface_container_high">#FF1F2D3B</color>
+    <color name="ss_surface_container_highest">#FF28394A</color>
 
-    <!-- Status semantics (readable on the primary-container hero card) -->
-    <color name="status_on">#FF81C995</color>
-    <color name="status_off">#FF9AA0A6</color>
-    <color name="status_warning">#FFFFB74D</color>
+    <!-- Semantic status colors -->
+    <color name="status_on">#FF5DD39E</color>
+    <color name="status_off">#FF8A99A8</color>
+    <color name="status_warning">#FFFBA652</color>
+    <color name="status_on_container">#FF133326</color>
+    <color name="status_warning_container">#FF3A2612</color>
 </resources>

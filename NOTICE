@@ -1,8 +1,6 @@
 Midtrack — copyright and attribution notice
 ==============================================
 
-This application is Midtrack.
-
 Product
 -------
   Name:        Midtrack
@@ -11,7 +9,7 @@ Product
   License:     GNU General Public License, version 3 (see LICENSE)
 
   Midtrack is an independent Android utility. It is not affiliated with,
-  endorsed by, or sponsored by Google, YouTube, YouTube Music, Spotify or any
+  endorsed by, or sponsored by Google, YouTube, YouTube Music, Spotify, or any
   other music service. Product names are used only to describe compatibility.
 
 Third-party components
@@ -29,13 +27,10 @@ Third-party components
   Material Icons
       Copyright (C) Google LLC
       License: Apache License 2.0
-      Some in-app UI glyphs (apps, timer, percent, shuffle, bell, search,
-      warning, history and the notification action icons) are Material Icons.
       https://fonts.google.com/icons
 
-  Kotlin standard library
-      Copyright (C) JetBrains s.r.o. and Kotlin Programming Language
-      contributors
+  Kotlin standard library & kotlinx.coroutines
+      Copyright (C) JetBrains s.r.o. and Kotlin contributors
       License: Apache License 2.0
       https://kotlinlang.org
 
@@ -49,12 +44,9 @@ Third-party components
 
 Artwork
 -------
-  The Midtrack name, launcher icon, notification icon and feature graphic
-  were created for this project and are distributed under the same GPL-3.0
-  terms as the application. No third-party artwork is bundled.
-
-  The icon is a play head inside a seek ring: a generic mark for "jump to a
-  point in a song", drawn as Android vector drawables.
+  The Midtrack name, launcher icon (mint waveform with amber needle on a deep
+  navy backdrop), notification icon, and feature graphic were created for this
+  project and are distributed under the same GPL-3.0 terms as the application.
 
 Privacy
 -------

@@ -7,7 +7,7 @@ plugins {
 }
 
 // Local release signing. The file is ignored by git; CI writes it from
-// repository secrets (see docs/releasing.md). Without it, release builds are
+// repository secrets (see docs/development.md). Without it, release builds are
 // left unsigned instead of silently falling back to a debug key.
 val keystorePropertiesFile = rootProject.file("keystore.properties")
 val keystoreProperties = Properties().apply {
@@ -25,8 +25,8 @@ android {
         applicationId = "com.xaepudin.midtrack"
         minSdk = 26
         targetSdk = 36
-        versionCode = 2
-        versionName = "1.0.1"
+        versionCode = 3
+        versionName = "2.0.0"
     }
 
     // English-only by design: strip the translated resources that
@@ -62,6 +62,7 @@ android {
 
     buildFeatures {
         buildConfig = true
+        viewBinding = true
     }
 
     compileOptions {
@@ -80,6 +81,11 @@ android {
 
 dependencies {
     implementation("com.google.android.material:material:1.14.0")
+    implementation("androidx.appcompat:appcompat:1.7.0")
+    implementation("androidx.activity:activity-ktx:1.9.3")
+    implementation("androidx.fragment:fragment-ktx:1.8.5")
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
     implementation("androidx.recyclerview:recyclerview:1.4.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
     testImplementation("junit:junit:4.13.2")
 }

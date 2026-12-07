@@ -5,7 +5,7 @@ name: Release
 #   git push origin v1.0.0
 #
 # A manual run only uploads workflow artifacts; it does not create a release.
-# Required repository secrets are documented in docs/releasing.md.
+# Required repository secrets are documented in docs/development.md.
 
 on:
   push:
@@ -55,7 +55,7 @@ jobs:
           KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           if [ -z "$KEYSTORE_BASE64" ]; then
-            echo "::error::ANDROID_KEYSTORE_BASE64 is not set. See docs/releasing.md."
+            echo "::error::ANDROID_KEYSTORE_BASE64 is not set. See docs/development.md."
             exit 1
           fi
           echo "$KEYSTORE_BASE64" | base64 --decode > release.keystore
